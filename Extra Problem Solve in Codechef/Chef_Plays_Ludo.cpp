@@ -1,0 +1,13 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main()
+{
+    int t; cin >> t;
+    while (t--)
+    {
+        int n; cin >> n;
+        (n == 6) ? cout << "YES" << endl : cout << "NO" << endl;
+    }
+    
+    return 0;
+}
